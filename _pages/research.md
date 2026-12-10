@@ -17,7 +17,7 @@ Gaia Data Release 4 sprint (December 2, 2026 - ongoing)
 With the recent _Gaia_ Data Release 4 (DR4) adding a treasure of new time-series data, I am actively pursuing concise and pointed science questions along with colleagues at KU Leuven. Here is a still-growing list of things we have been up to:
 
 
-* **_Expanding the population blue stragglers in wide binaries_** - Focusing on a large sample of 2044 blue straggler stars across 476 cluster and associations, we present a catalog of 250+ new astrometric binaries using DR4 observations ([Wang, Deshmukh, Fritzewski, et al. 2026](https://scixplorer.org/abs/2026arXiv261207958W/abstract)).
+* **_Expanding the population of blue stragglers in wide binaries_** - Focusing on a large sample of 2044 blue straggler stars across 476 cluster and associations, we present a catalog of 250+ new astrometric binaries using DR4 observations ([Wang, Deshmukh, Fritzewski, et al. 2026](https://scixplorer.org/abs/2026arXiv261207958W/abstract)).
 
 
 
