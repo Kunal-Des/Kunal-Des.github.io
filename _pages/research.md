@@ -11,7 +11,7 @@ author_profile: true
 {% include base_path %}
 
 
-Gaia Data Release 4 sprint (December 2 2026 - ongoing)
+Gaia Data Release 4 sprint (December 2, 2026 - ongoing)
 ======
 
 With the recent _Gaia_ Data Release 4 (DR4) adding a treasure of new time-series data, I am actively pursuing concise and pointed science questions along with colleagues at KU Leuven. Here is a still-growing list of things we have been up to:
