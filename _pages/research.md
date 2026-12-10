@@ -11,7 +11,28 @@ author_profile: true
 {% include base_path %}
 
 
-My current research focuses on observations of massive binary stars. I also maintain continued interest in hot subdwarf binaries and related objects through occasional projects. Below is a short summary of my main projects. 
+Gaia Data Release 4 sprint (December 2 2026 - ongoing)
+======
+
+With the recent _Gaia_ Data Release 4 (DR4) adding a treasure of new time-series data, I am actively pursuing concise and pointed science questions along with colleagues at KU Leuven. Here is a still-growing list of things we have been up to:
+
+
+* **_Expanding the population blue stragglers in wide binaries_** - Focusing on a large sample of 2044 blue straggler stars across 476 cluster and associations, we present a catalog of 250+ new astrometric binaries using DR4 observations ([Wang, Deshmukh, Fritzewski, et al. 2026](https://scixplorer.org/abs/2026arXiv261207958W/abstract)).
+
+
+
+* **_Hunting the long-missing long-period OB + BH binaries_** - Leveraging epoch astrometry from DR4 for all massive stars in the ALS III catalog, we reported a catalog of 67 candidate OB + BH binaries. We also analyze nine of them in more detail to confirm their OB + BH nature ([Janssens et al. 2026a](https://scixplorer.org/abs/2026arXiv261210109J/abstract),[Janssens et al. 2026b](https://scixplorer.org/abs/2026arXiv261213669J/abstract)).
+
+
+More coming before Christmas..
+
+
+
+Primary research
+======
+
+
+My research focuses on observations of massive binary stars. I also maintain continued interest in hot subdwarf binaries and related objects through occasional projects. Below is a short summary of my main projects. 
 
 
 Massive stars
