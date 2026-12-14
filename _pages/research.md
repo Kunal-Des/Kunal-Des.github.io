@@ -21,7 +21,7 @@ With the recent _Gaia_ Data Release 4 (DR4) adding a treasure of new time-series
 
 
 
-* **_Hunting the long-missing long-period OB + BH binaries_** - Leveraging epoch astrometry from DR4 for all massive stars in the ALS III catalog, we reported a catalog of 67 candidate OB + BH binaries. We also analyze nine of them in more detail to confirm their OB + BH nature ([Janssens et al. 2026a](https://scixplorer.org/abs/2026arXiv261210109J/abstract),[Janssens et al. 2026b](https://scixplorer.org/abs/2026arXiv261213669J/abstract)).
+* **_Hunting the long-missing long-period OB + BH binaries_** - Leveraging epoch astrometry from DR4 for all massive stars in the ALS III catalog, we reported a catalog of 67 candidate OB + BH binaries ([Janssens et al. 2026](https://scixplorer.org/abs/2026arXiv261210109J/abstract)).
 
 
 More coming before Christmas..
