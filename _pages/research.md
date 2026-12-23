@@ -16,12 +16,15 @@ Gaia Data Release 4 sprint (December 2, 2026 - ongoing)
 
 With the recent _Gaia_ Data Release 4 (DR4) adding a treasure of new time-series data, I am actively pursuing concise and pointed science questions along with colleagues at KU Leuven. Here is a still-growing list of things we have been up to:
 
-
-* **_Expanding the population of blue stragglers in wide binaries_** - Focusing on a large sample of 2044 blue straggler stars across 476 clusters and associations, we present a catalog of 250+ new astrometric binaries using DR4 observations ([Wang, Deshmukh, Fritzewski, et al. 2026](https://scixplorer.org/abs/2026arXiv261207958W/abstract)).
-
+* **_Long-period Galactic Wolf-Rayet binaries are truly missing_** - We explore a sample of 276 Galactic Wolf-Rayet stars, performing an extensive companion search using DR4 epoch astrometry and comparing to realistic mock populations based on detailed binary evolution. We report many long-period binaries - old and new - but find a glaring deficit in observations, challenging traditional binary mass-transfer assumptions ([Deshmukh et al. submitted](https://arxiv.org/abs/2612.37682)).
 
 
-* **_Hunting the long-missing long-period OB + BH binaries_** - Leveraging epoch astrometry from DR4 for all massive stars in the ALS III catalog, we reported a catalog of 67 candidate OB + BH binaries ([Janssens et al. 2026](https://scixplorer.org/abs/2026arXiv261210109J/abstract)).
+* **_Hunting the long-missing long-period OB + BH binaries_** - Leveraging epoch astrometry from DR4 for all massive stars in the ALS III catalog, we report a catalog of 67 candidate OB + BH binaries ([Janssens et al. submitted](https://scixplorer.org/abs/2026arXiv261210109J/abstract)).
+
+
+* **_Expanding the population of blue stragglers in wide binaries_** - Focusing on a large sample of 2044 blue straggler stars across 476 clusters and associations, we present a catalog of 250+ new astrometric binaries using DR4 observations ([Wang, Deshmukh, Fritzewski, et al. submitted](https://scixplorer.org/abs/2026arXiv261207958W/abstract)).
+
+
 
 
 More coming before Christmas..
@@ -58,7 +61,7 @@ Classical Wolf-Rayet (WR) stars are evolved, stripped cores of stars with initia
 
 
 
-* **_Does WR 6 have a low-mass companion or large-scale wind structures?_** - Pushing the power of VLTI/GRAVITY to its limits, we tackled the long-standing debate around what causes the periodic variability in WR 6, finding new evidence in favor of corotating-interaction regions as the underlying phenomenon ([Deshmukh et al. in press](https://arxiv.org/abs/2610.14348)).
+* **_Does WR 6 have a low-mass companion or large-scale wind structures?_** - Pushing the power of VLTI/GRAVITY to its limits, we tackled the long-standing debate around what causes the periodic variability in WR 6, finding new evidence in favor of corotating-interaction regions as the underlying phenomenon ([Deshmukh et al. submitted](https://arxiv.org/abs/2610.14348)).
 
 
 
